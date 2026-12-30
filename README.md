@@ -4,7 +4,7 @@ A one-screen phone app with my photo, my name and a line about me, and a button 
 
 **Built for:** Workora App Development, Task 1 (Your First App Screen)
 
-**Screen recording:** PASTE YOUR GOOGLE DRIVE OR UNLISTED YOUTUBE LINK HERE
+**Screen recording:** [Watch my app demonstration](https://drive.google.com/file/d/1bYLUhN240b9aNOO2fl1DM4qhSp2kDkrs/view?usp=drivesdk)
 
 ![Say Hello on a phone](screenshot.png)
 
